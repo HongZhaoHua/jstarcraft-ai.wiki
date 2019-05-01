@@ -1,8 +1,8 @@
 本教程将提供更多关于JStarCraft-AI框架的设计原理与开发细节.
 
-## 如何使用转换器(How To Use Data Converter)
+## 如何使用数据转换器(How To Use Data Converter)
 
-转换器负责将指定的数据格式转换为数据模型(DataModule)
+**数据转换器**(DataConverter)负责将指定的数据格式转换为**数据模块**(DataModule)
 
 * 查询转换器(QueryConverter)
     * HQL
@@ -22,7 +22,7 @@
 
 *****
 
-## 如何使用处理器(How To Use Data Processor)
+## 如何使用数据处理器(How To Use Data Processor)
 
 #### 选择数据(DataSelector)
 
